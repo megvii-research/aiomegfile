@@ -1,6 +1,11 @@
 aiomegfile - Asyncio implementation of megfile
 ---
 
+> [!IMPORTANT]
+> **aiomegfile is no longer maintained, and this repository will be archived and made read-only.**
+>
+> Our benchmarks showed that the asynchronous implementation offers no significant performance advantage over [megfile](https://github.com/megvii-research/megfile)'s multithreaded implementation for most tested workloads. Given the additional complexity and maintenance overhead of supporting a separate async library, we have decided to focus our development efforts on megfile. We recommend using megfile for new projects.
+
 [![Build](https://github.com/megvii-research/aiomegfile/actions/workflows/run-tests.yml/badge.svg?branch=main)](https://github.com/megvii-research/aiomegfile/actions/workflows/run-tests.yml)
 [![Documents](https://github.com/megvii-research/aiomegfile/actions/workflows/publish-docs.yml/badge.svg)](https://github.com/megvii-research/aiomegfile/actions/workflows/publish-docs.yml)
 [![Codecov](https://img.shields.io/codecov/c/gh/megvii-research/aiomegfile)](https://app.codecov.io/gh/megvii-research/aiomegfile/)
